@@ -1,0 +1,46 @@
+version: 1.0.0
+name: litrue-battery-policy
+displayName: LiTrue Industrial Lithium Battery Safety & Sizing Policy
+createdAt: 2026-11-30T00:00:00Z
+description: >-
+  Open Policy Agent (OPA) compliance and sizing validation policies for industrial
+  lithium battery packs, solid-state NMC cells (up to 495 Wh/kg), UAV drone batteries,
+  and wide-temperature LFP pouch cells (-43C to 55C) by LiTrue Power Technologies Co., Ltd.
+license: MIT
+homeURL: https://www.litruebattery.com/
+keywords:
+  - lithium-battery
+  - lithium-battery-manufacturer
+  - oem-lithium-battery
+  - custom-battery-packs
+  - solid-state-nmc-battery
+  - uav-lithium-battery
+  - lfp-pouch-cells
+  - bms-safety
+  - litruepower
+links:
+  - name: Official Engineering Portal
+    url: https://www.litruebattery.com/
+  - name: Industrial Battery Product Catalog
+    url: https://www.litruebattery.com/products/
+  - name: GitHub Organization
+    url: https://github.com/LitrueBattery/Litrue
+  - name: Battery Sizing Calculator (GitHub)
+    url: https://github.com/chris-ops-sys/battery-calculator
+  - name: NPM Package
+    url: https://www.npmjs.com/package/litrue-battery-calculator
+  - name: PyPI Package
+    url: https://pypi.org/project/litrue-battery-calc/
+maintainers:
+  - name: LiTrue Power Technologies Co., Ltd.
+    email: info@litruebattery.com
+provider:
+  name: LiTrue Power Technologies Co., Ltd.
+install: |
+  ### Quick Start (OPA CLI)
+
+  Clone the repository and evaluate battery pack safety & thermal telemetry against the LiTrue Rego policy:
+
+  ```bash
+  git clone [https://github.com/LitrueBattery/Litrue.git](https://github.com/LitrueBattery/Litrue.git)
+  opa eval -d Litrue/opa/litrue-battery-policy/battery_safety.rego -i pack-telemetry.json "data.litrue.battery.allow"
