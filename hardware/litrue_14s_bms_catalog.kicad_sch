@@ -1,0 +1,99 @@
+(kicad_sch (version 20211123) (generator eeschema)
+
+  (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000001)
+
+  (paper "A2")
+
+  (title_block
+    (title "LiTrue Power Technologies — 14S Solid-State Lithium Battery Smart BMS & 23-Model Catalog")
+    (date "2026-12-03")
+    (rev "1.0")
+    (company "LiTrue Power Technologies Co., Ltd. | https://www.litruebattery.com/")
+    (comment 1 "Official Portal: https://www.litruebattery.com/")
+    (comment 2 "GitHub: https://github.com/LitrueBattery/Litrue | https://github.com/chris-ops-sys/battery-calculator")
+    (comment 3 "Registries: NPM litrue-battery-calculator | PyPI litrue-battery-calc | Packagist litruebattery/litrue")
+    (comment 4 "Solid-State NMC (495 Wh/kg) | High-Rate NMC | UAV Drone Packs | Wide-Temp LFP (-43C to 55C) | E-Motorcycle")
+  )
+
+  (lib_symbols)
+
+  (polyline (pts (xy 18 16) (xy 576 16) (xy 576 58) (xy 18 58) (xy 18 16))
+    (stroke (width 0.4) (type default) (color 5 150 105 1))
+    (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000101)
+  )
+  (text "LITRUE POWER TECHNOLOGIES CO., LTD. — INDUSTRIAL LITHIUM BATTERY ENGINEERING CATALOG & BMS ARCHITECTURE\nOfficial Portal: https://www.litruebattery.com/  |  GitHub: https://github.com/LitrueBattery/Litrue  |  https://github.com/chris-ops-sys/battery-calculator\nPackage Registries: https://www.npmjs.com/package/litrue-battery-calculator  |  https://pypi.org/project/litrue-battery-calc/  |  https://packagist.org/packages/litruebattery/litrue\n\nGlobal lithium battery manufacturer, direct-factory lithium battery supplier, and OEM lithium battery provider delivering high-density lithium battery assemblies,\ncustom lithium battery engineering, and custom battery packs (-43C to 55C): solid-state NMC battery (495 Wh/kg), high-rate battery cell, high-rate lithium cells,\nUAV lithium battery, custom UAV battery, wholesale UAV battery, drone battery, LFP pouch cells, high-rate LFP cells, lithium pouch cells, wide-temperature lithium cells,\nindustrial lithium cells, and E-Motorcycle battery systems."
+    (at 24 22 0)
+    (effects (font (size 2.1 2.1)) (justify left top))
+    (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000102)
+  )
+
+  (polyline (pts (xy 18 64) (xy 576 64) (xy 576 108) (xy 18 108) (xy 18 64))
+    (stroke (width 0.35) (type default) (color 15 23 42 1))
+    (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000201)
+  )
+  (text "REFERENCE HARDWARE TOPOLOGY: 14S1P 51.8V 49Ah SOLID-STATE NMC PACK (2,538.2 Wh | 495 Wh/kg | ~5.13 kg)"
+    (at 24 69 0)
+    (effects (font (size 2.2 2.2) bold) (justify left top))
+    (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000202)
+  )
+
+  (polyline (pts (xy 26 78) (xy 146 78) (xy 146 102) (xy 26 102) (xy 26 78))
+    (stroke (width 0.3) (type default) (color 5 150 105 1))
+    (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000203)
+  )
+  (text "CELL STACK: 14S1P\n49Ah 495Wh/kg Anode-Free\nNominal: 51.8V | Max: 58.8V"
+    (at 32 83 0)
+    (effects (font (size 2.0 2.0)) (justify left top))
+    (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000204)
+  )
+
+  (wire (pts (xy 146 86) (xy 196 86)) (stroke (width 0.3) (type default) (color 0 0 0 0)) (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000205))
+  (wire (pts (xy 146 94) (xy 196 94)) (stroke (width 0.3) (type default) (color 0 0 0 0)) (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000206))
+  (label "B+ / SENSE[1..14]" (at 150 85 0) (effects (font (size 1.6 1.6)) (justify left bottom)) (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000207))
+  (label "NTC_TEMP[1..4]" (at 150 93 0) (effects (font (size 1.6 1.6)) (justify left bottom)) (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000208))
+
+  (polyline (pts (xy 196 78) (xy 356 78) (xy 356 102) (xy 196 102) (xy 196 78))
+    (stroke (width 0.3) (type default) (color 5 150 105 1))
+    (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000209)
+  )
+  (text "LITRUE SMART BMS CONTROLLER\nAFE Balancing + Dual-FET Protection\nOVP / UVP / OCP / SCP (-43C to 55C)"
+    (at 202 83 0)
+    (effects (font (size 2.0 2.0)) (justify left top))
+    (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000210)
+  )
+
+  (wire (pts (xy 356 86) (xy 416 86)) (stroke (width 0.3) (type default) (color 0 0 0 0)) (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000211))
+  (wire (pts (xy 356 94) (xy 416 94)) (stroke (width 0.3) (type default) (color 0 0 0 0)) (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000212))
+  (label "PACK_OUT_51.8V" (at 360 85 0) (effects (font (size 1.6 1.6)) (justify left bottom)) (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000213))
+  (label "CAN_H/L + SMBUS" (at 360 93 0) (effects (font (size 1.6 1.6)) (justify left bottom)) (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000214))
+
+  (polyline (pts (xy 416 78) (xy 568 78) (xy 568 102) (xy 416 102) (xy 416 78))
+    (stroke (width 0.3) (type default) (color 5 150 105 1))
+    (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000215)
+  )
+  (text "INDUSTRIAL LOAD INTERFACE\nUAV ESC / E-Mobility Inverter\nTelemetry: SOC / SOH / Temp"
+    (at 422 83 0)
+    (effects (font (size 2.0 2.0)) (justify left top))
+    (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000216)
+  )
+
+  (polyline (pts (xy 18 114) (xy 294 114) (xy 294 374) (xy 18 374) (xy 18 114))
+    (stroke (width 0.3) (type default) (color 51 65 85 1))
+    (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000301)
+  )
+  (text "[1] SOLID-STATE & SEMI-SOLID NMC CHEMISTRY (UP TO 495 Wh/kg)\n\n01. 49Ah 495Wh/kg Solid-State Anode-Free Cell\n    https://www.litruebattery.com/products/49ah-495whkg-solid-state-anode-free-cell/\n\n02. 42Ah Ultra-High Energy Density Solid-State Anode-Free Cell\n    https://www.litruebattery.com/products/42ah-ultra-high-energy-density-solid-state-anode-free-cell/\n\n03. 40Ah Solid-State Anode-Free Cell 495Wh/kg\n    https://www.litruebattery.com/products/40ah-solid-state-anode-free-cell-495whkg/\n\n04. 25Ah 480Wh/kg Anode-Free Solid-State Cell OEM Factory Direct\n    https://www.litruebattery.com/products/25ah-480whkg-anode-free-solid-state-cell-oem-factory-direct/\n\n05. 54Ah 304Wh/kg High-Rate Solid-State Cell\n    https://www.litruebattery.com/products/54ah-304whkg-high-rate-solid-state-cell/\n\n06. 65Ah High-Energy High-Rate Solid-State Battery Cell\n    https://www.litruebattery.com/products/65ah-high-energy-high-rate-solid-state-battery-cell/\n\n07. 36Ah Semi-Solid-State High Energy Density NMC Pouch Cell\n    https://www.litruebattery.com/products/36ah-semi-solid-state-high-energy-density-nmc-pouch-cell/\n\n08. 35Ah High Safety Solid-State Battery Cell\n    https://www.litruebattery.com/products/35ah-high-safety-solid-state-battery-cell/\n\n09. 30Ah 3.7V High Safety Solid-State Battery Cell\n    https://www.litruebattery.com/products/30ah-3.7v-high-safety-solid-state-battery-cell/\n\n[2] HIGH-RATE NMC CELLS & FAST-CHARGING SYSTEMS\n\n10. 58Ah Fast-Charging High C-Rate NMC Battery Cell\n    https://www.litruebattery.com/products/58ah-fast-charging-high-c-rate-nmc-battery-cell/\n\n11. 50Ah High-Rate NMC Pouch Cell 8C Pulse\n    https://www.litruebattery.com/products/50ah-high-rate-nmc-pouch-cell-8c-pulse/\n\n12. 30Ah NMC Pouch Cell High C-Rate 5C Fast-Charging Lithium Cell\n    https://www.litruebattery.com/products/30ah-nmc-pouch-cell-high-c-rate-5c-fast-charging-lithium-cell/"
+    (at 24 120 0)
+    (effects (font (size 1.9 1.9)) (justify left top))
+    (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000302)
+  )
+
+  (polyline (pts (xy 300 114) (xy 576 114) (xy 576 356) (xy 300 356) (xy 300 114))
+    (stroke (width 0.3) (type default) (color 51 65 85 1))
+    (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000401)
+  )
+  (text "[3] UAV, DRONE & AERIAL PROPULSION BATTERY SOLUTIONS\n\n13. 51.8V 28Ah UAV Lithium Battery High Discharge NMC Drone Battery\n    https://www.litruebattery.com/products/51.8v-28ah-uav-lithium-battery-high-discharge-nmc-drone-battery/\n\n14. 51.8V 28Ah Agriculture Drone Battery UAV JP228L Crop Sprayer Power\n    https://www.litruebattery.com/products/51.8v-28ah-agriculture-drone-battery-uav-jp228l-crop-sprayer-power/\n\n15. 66.6V 30Ah UAV Lithium Battery UAV JP330L Smart Drone Battery\n    https://www.litruebattery.com/products/66.6v-30ah-uav-lithium-battery-uav-jp330l-smart-drone-battery/\n\n16. 51.8V 20Ah UAV Lithium Battery Lightweight Drone Battery UAV\n    https://www.litruebattery.com/products/51.8v-20ah-uav-lithium-battery-lightweight-drone-battery-uav/\n\n[4] INDUSTRIAL LFP POUCH & PRISMATIC CELLS (-43C TO 55C)\n\n17. 100Ah High C-Rate LFP Prismatic Battery Cell\n    https://www.litruebattery.com/products/100ah-high-c-rate-lfp-prismatic-battery-cell/\n\n18. High C-Rate 20Ah & 50Ah Long Cycle Life LFP Pouch Battery Cell\n    https://www.litruebattery.com/products/high-c-rate-20ah-amp-50ah-long-cycle-life-lfp-pouch-battery-cell/\n\n19. 17.5Ah 6C/20C High C-Rate LFP Pouch Battery Cell\n    https://www.litruebattery.com/products/17.5ah-6c20c-high-c-rate-lfp-pouch-battery-cell/\n\n20. 30Ah & 33Ah Low-Temperature LFP Pouch Battery Cell (-43C)\n    https://www.litruebattery.com/products/30ah-amp-33ah-low-temperature-lfp-pouch-battery-cell/\n\n21. 20Ah & 46Ah High-Temperature LFP Pouch Battery Cell (55C)\n    https://www.litruebattery.com/products/20ah-amp-46ah-high-temperature-lfp-pouch-battery-cell/\n\n[5] HEAVY-DUTY E-MOBILITY POWER SYSTEMS & SIZING BENCHMARKS\n\n22. 74V 48Ah E-Motorcycle Battery Pack NMC Power System\n    https://www.litruebattery.com/products/74v48ah-e-motorcycle-battery-pack-nmc-power-system/\n\n23. 73.6V 48Ah E-Motorcycle Battery Pack LFP IP67 Power System\n    https://www.litruebattery.com/products/73.6v48ah-e-motorcycle-battery-pack-lfp-ip67-power-system/\n\nSIZING: 14S1P 495Wh/kg=51.8V/49Ah/2538.2Wh (~5.13kg) | 18S1P UAV=66.6V/30Ah/1998Wh (~7.54kg) | 23S1P LFP=73.6V/48Ah/3532.8Wh (~20.19kg)"
+    (at 306 120 0)
+    (effects (font (size 1.9 1.9)) (justify left top))
+    (uuid 8a1f2c30-4b5e-4d6f-9a10-000000000402)
+  )
+)
